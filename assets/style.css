@@ -153,3 +153,8 @@ footer{background:#060607;color:rgba(255,255,255,.6);padding:70px 0 34px;font-si
   .facts dl div{grid-template-columns:1fr;gap:2px}
 }
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.legal-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.legal-tabs a{font-size:14px;text-decoration:none;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.2);padding:8px 16px;border-radius:999px}
+.legal-tabs a:hover{color:#fff;border-color:rgba(255,255,255,.5)}
+.legal-tabs a.on{background:#fff;color:var(--ink);border-color:#fff}
